@@ -1,6 +1,6 @@
 # Hi, I'm Anastasia Lynch👋
 
-**Business Analytics student · Future Business Analyst**
+**Business Analytics Student · Future Business Analyst**
 
 <!-- Mission 3: put your photo on the line below. -->
 <img width="200" alt="IMG_9235" src="https://github.com/user-attachments/assets/c1251863-433c-4c8e-acc9-655369217a60" />
