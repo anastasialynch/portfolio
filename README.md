@@ -30,4 +30,4 @@ I'm a Business Analytics student at University of Delaware. Through my experienc
 
 ## Contact
 
-- LinkedIn: (paste your LinkedIn link here, or delete this line)
+- LinkedIn: https://www.linkedin.com/in/anastasia-lynch-41100b22a/
